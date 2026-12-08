@@ -4,67 +4,22 @@ PRODID:-//notion2cal//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Notion Calendar
 BEGIN:VEVENT
-SUMMARY:Schulpause Handy: Religion-Stoff klären (Mitschüler/Lehrkraft)\,
-  Amir wegen Tutorial 1 und Gesellschaftsvertrag (15 Min)
-DTSTART;TZID="UTC+01:00":20261208T093000
-DTEND;TZID="UTC+01:00":20261208T094500
-DTSTAMP:20261208T004001Z
-UID:42f7ce28-5971-8102-84db-e0287ee03f51@notion2cal
-URL:https://app.notion.com/p/Schulpause-Handy-Religion-Stoff-kl-ren-Mitsch
- -ler-Lehrkraft-Amir-wegen-Tutorial-1-und-Gesellscha-42f7ce285971810284dbe0
- 287ee03f51
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Englisch-SA 15.12.: Hörverstehen mit NotebookLM üben (25 Min\; C
  laude liefert den NotebookLM-Prompt als Block)
 DTSTART;TZID="UTC+01:00":20261210T171000
 DTEND;TZID="UTC+01:00":20261210T173500
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:42f7ce28-5971-8112-ab51-e9dd19a200da@notion2cal
 URL:https://app.notion.com/p/Englisch-SA-15-12-H-rverstehen-mit-NotebookLM
  -ben-25-Min-Claude-liefert-den-NotebookLM-Prompt-a-42f7ce2859718112ab51e9d
  d19a200da
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Lesen Teil 1 (Fixblock\, ca. 7 Seiten\, 50 Min\; Methodenwechsel n
- ach 16. Ausfall: Rest 3 Seiten auf dem Schulweg im Bus\; Handy weg)
-DTSTART;TZID="UTC+01:00":20261208T063000
-DTEND;TZID="UTC+01:00":20261208T072000
-DTSTAMP:20261208T004001Z
-UID:42f7ce28-5971-8137-9953-e24d32b8db0c@notion2cal
-URL:https://app.notion.com/p/Lesen-Teil-1-Fixblock-ca-7-Seiten-50-Min-Meth
- odenwechsel-nach-16-Ausfall-Rest-3-Seiten-auf-de-42f7ce28597181379953e24d3
- 2b8db0c
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lesen Teil 1 (Fixblock\, ca. 7 Seiten\, 50 Min\; Methodenwechs
- el nach 16. Ausfall: Rest 3 Seiten auf dem Schulweg im Bus\; Handy weg)
-TRIGGER:-PT1H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lesen Teil 1 (Fixblock\, ca. 7 Seiten\, 50 Min\; Methodenwechs
- el nach 16. Ausfall: Rest 3 Seiten auf dem Schulweg im Bus\; Handy weg)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Englischlehrerin fragen (5 Min\, Unterricht Engl. 11:30): Welche T
- eile hat die SA 15.12. (Hörverstehen\, Mediation\, Textanalyse)?
-DTSTART;TZID="UTC+01:00":20261208T113000
-DTEND;TZID="UTC+01:00":20261208T113500
-DTSTAMP:20261208T004001Z
-UID:42f7ce28-5971-813e-bda3-d5dcafb45bdf@notion2cal
-URL:https://app.notion.com/p/Englischlehrerin-fragen-5-Min-Unterricht-Engl
- -11-30-Welche-Teile-hat-die-SA-15-12-H-rverstehe-42f7ce285971813ebda3d5dca
- fb45bdf
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:HTF-BTC-Prüfung vor FOMC 09.12.: Anstieg vom Tief 5 oder 3 Wellen
  ? (30 Min\, Chart\; Opus-Session nur falls nötig) [W:htf-btc-ausloeser]
 DTSTART;TZID="UTC+01:00":20261208T164500
 DTEND;TZID="UTC+01:00":20261208T171500
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:42f7ce28-5971-8144-b6e5-c35368942dda@notion2cal
 URL:https://app.notion.com/p/HTF-BTC-Pr-fung-vor-FOMC-09-12-Anstieg-vom-Ti
  ef-5-oder-3-Wellen-30-Min-Chart-Opus-Session-nur--42f7ce2859718144b6e5c353
@@ -74,7 +29,7 @@ BEGIN:VEVENT
 SUMMARY:Freunde/Spaß (60 Min\; Gesundheits-Minimum\; Annahme Uhrzeit)
 DTSTART;TZID="UTC+01:00":20261208T190000
 DTEND;TZID="UTC+01:00":20261208T200000
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:42f7ce28-5971-8164-8512-ed3dcf74bbe2@notion2cal
 URL:https://app.notion.com/p/Freunde-Spa-60-Min-Gesundheits-Minimum-Annahm
  e-Uhrzeit-42f7ce28597181648512ed3dcf74bbe2
@@ -84,7 +39,7 @@ SUMMARY:EW Engpass-Aktion: die drei übrigen verpassten Setups ins Journal
   nachtragen (Einstieg/Stop/Ziel) (30 Min\; Chart/Laptop\; vom Mo)
 DTSTART;TZID="UTC+01:00":20261208T174500
 DTEND;TZID="UTC+01:00":20261208T181500
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:42f7ce28-5971-8169-9674-f361bb93fb54@notion2cal
 URL:https://app.notion.com/p/EW-Engpass-Aktion-die-drei-brigen-verpassten-
  Setups-ins-Journal-nachtragen-Einstieg-Stop-Ziel-3-42f7ce28597181699674f36
@@ -95,7 +50,7 @@ SUMMARY:Koenz-Kommentare: Rest laut koenz-luecken-liste-2026-12-07 nachtra
  gen (Fixblock\, 30 Min\; keine neuen Trades)
 DTSTART;TZID="UTC+01:00":20261208T200000
 DTEND;TZID="UTC+01:00":20261208T203000
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:42f7ce28-5971-81a1-9d42-e081e9419091@notion2cal
 URL:https://app.notion.com/p/Koenz-Kommentare-Rest-laut-koenz-luecken-list
  e-2026-12-07-nachtragen-Fixblock-30-Min-keine-neuen-42f7ce28597181a19d42e0
@@ -114,20 +69,10 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Schulweg: Lesen Teil 2 (3 Seiten\, Buch\; Annahme Buch im Rucksack
- )
-DTSTART;TZID="UTC+01:00":20261208T073000
-DTEND;TZID="UTC+01:00":20261208T080000
-DTSTAMP:20261208T004001Z
-UID:42f7ce28-5971-81a2-837f-d741444a406e@notion2cal
-URL:https://app.notion.com/p/Schulweg-Lesen-Teil-2-3-Seiten-Buch-Annahme-B
- uch-im-Rucksack-42f7ce28597181a2837fd741444a406e
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Spaziergang ohne Handy (20 Min\; Gesundheits-Minimum)
 DTSTART;TZID="UTC+01:00":20261208T172000
 DTEND;TZID="UTC+01:00":20261208T174000
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:42f7ce28-5971-81df-8598-cbb08a92a329@notion2cal
 URL:https://app.notion.com/p/Spaziergang-ohne-Handy-20-Min-Gesundheits-Min
  imum-42f7ce28597181df8598cbb08a92a329
@@ -138,7 +83,7 @@ SUMMARY:Mechanische Strategien mit Claude besprechen: fünf lebt-Kandidate
  ding/mech-strategien/echtgeld-unterlage-2026-11-26.md)
 DTSTART;TZID="UTC+01:00":20261212T120000
 DTEND;TZID="UTC+01:00":20261212T124500
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:42f7ce28-5971-81e0-bfc0-e792359ab996@notion2cal
 URL:https://app.notion.com/p/Mechanische-Strategien-mit-Claude-besprechen-
  f-nf-lebt-Kandidaten-bis-Echtgeld-Rangfolge-Stufe-7--42f7ce28597181e0bfc0e
@@ -150,7 +95,7 @@ SUMMARY:Rückweg Handy: EW S1 Runde 20 (2 Fragen\, 10 Min) und Langfristto
  n\; Fixblock\, 4. Anlauf\, jetzt per Handy statt Laptop-Abendblock)
 DTSTART;TZID="UTC+01:00":20261208T145000
 DTEND;TZID="UTC+01:00":20261208T151000
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:42f7ce28-5971-81f7-971d-c75400542ef3@notion2cal
 URL:https://app.notion.com/p/R-ckweg-Handy-EW-S1-Runde-20-2-Fragen-10-Min-
  und-Langfristtopf-Mischung-Aktien-35-Gold-25-Ef-42f7ce28597181f7971dc75400
@@ -161,7 +106,7 @@ SUMMARY:Schwimmen (jeden Freitag 16:45–17:30\; Hinweg 20 Min ab 16:25\,
  Rückweg 20 Min bis ca. 17:50)
 DTSTART;TZID="UTC+01:00":20261211T162500
 DTEND;TZID="UTC+01:00":20261211T175000
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:42c7ce28-5971-81e8-9a1d-eedf68b0a993@notion2cal
 URL:https://app.notion.com/p/Schwimmen-jeden-Freitag-16-45-17-30-Hinweg-20
  -Min-ab-16-25-R-ckweg-20-Min-bis-ca-17-50-42c7ce28597181e89a1deedf68b0a993
@@ -183,7 +128,7 @@ SUMMARY:Geschichte: kleine schriftliche Leistungserhebung (Stoff vom Vorta
  g)
 DTSTART;TZID="UTC+01:00":20270112T080000
 DTEND;TZID="UTC+01:00":20270112T084500
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:4297ce28-5971-810a-b036-ff1032fb7439@notion2cal
 URL:https://app.notion.com/p/Geschichte-kleine-schriftliche-Leistungserheb
  ung-Stoff-vom-Vortag-4297ce285971810ab036ff1032fb7439
@@ -205,7 +150,7 @@ SUMMARY:Geo-SA 13.01.: Lernen 3/4 Abfrage der Fehlerthemen (25 Min\; Teil
  des groben Lernplans)
 DTSTART;TZID="UTC+01:00":20270109T120000
 DTEND;TZID="UTC+01:00":20270109T122500
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:4127ce28-5971-811c-9f0d-db78b9ab71dd@notion2cal
 URL:https://app.notion.com/p/Geo-SA-13-01-Lernen-3-4-Abfrage-der-Fehlerthe
  men-25-Min-Teil-des-groben-Lernplans-4127ce285971811c9f0ddb78b9ab71dd
@@ -215,7 +160,7 @@ SUMMARY:Religion-SA 22.12.: Lernen 3/4 Abfrage der Fehlerthemen (25 Min\;
  Teil des groben Lernplans)
 DTSTART;TZID="UTC+01:00":20261212T120000
 DTEND;TZID="UTC+01:00":20261212T122500
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:4127ce28-5971-8122-aa1c-fbce8fbc5f2c@notion2cal
 URL:https://app.notion.com/p/Religion-SA-22-12-Lernen-3-4-Abfrage-der-Fehl
  erthemen-25-Min-Teil-des-groben-Lernplans-4127ce2859718122aa1cfbce8fbc5f2c
@@ -225,7 +170,7 @@ SUMMARY:Deutsch-SA 12.03.: Lernen 3/4 Abfrage der Fehlerthemen (25 Min\; T
  eil des groben Lernplans)
 DTSTART;TZID="UTC+01:00":20270305T173500
 DTEND;TZID="UTC+01:00":20270305T180000
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:4127ce28-5971-8129-a492-e904894b0ac0@notion2cal
 URL:https://app.notion.com/p/Deutsch-SA-12-03-Lernen-3-4-Abfrage-der-Fehle
  rthemen-25-Min-Teil-des-groben-Lernplans-4127ce2859718129a492e904894b0ac0
@@ -235,7 +180,7 @@ SUMMARY:Geo-SA 13.01.: Lernen 1/4 Überblick (Podcast\, lesen\, dann Abfra
  ge) (25 Min\; Teil des groben Lernplans)
 DTSTART;TZID="UTC+01:00":20261220T120000
 DTEND;TZID="UTC+01:00":20261220T122500
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:4127ce28-5971-812f-9c00-f6a356ced479@notion2cal
 URL:https://app.notion.com/p/Geo-SA-13-01-Lernen-1-4-berblick-Podcast-lese
  n-dann-Abfrage-25-Min-Teil-des-groben-Lernplan-4127ce285971812f9c00f6a356c
@@ -246,7 +191,7 @@ SUMMARY:Mathe-SA 04.03.: Lernen 4/4 Vortag\, leichte Abfrage\, früh enden
   (25 Min\; Teil des groben Lernplans)
 DTSTART;TZID="UTC+01:00":20270303T173500
 DTEND;TZID="UTC+01:00":20270303T180000
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:4127ce28-5971-8144-a3da-c6bf619aaa7c@notion2cal
 URL:https://app.notion.com/p/Mathe-SA-04-03-Lernen-4-4-Vortag-leichte-Abfr
  age-fr-h-enden-25-Min-Teil-des-groben-Lernplans-4127ce2859718144a3dac6bf61
@@ -257,7 +202,7 @@ SUMMARY:Englisch-SA 09.03.: Lernen 2/4 Abfrage aus dem Kopf (25 Min\; Teil
   des groben Lernplans)
 DTSTART;TZID="UTC+01:00":20270223T173500
 DTEND;TZID="UTC+01:00":20270223T180000
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:4127ce28-5971-814e-9089-e6801a17b36e@notion2cal
 URL:https://app.notion.com/p/Englisch-SA-09-03-Lernen-2-4-Abfrage-aus-dem-
  Kopf-25-Min-Teil-des-groben-Lernplans-4127ce285971814e9089e6801a17b36e
@@ -267,7 +212,7 @@ SUMMARY:Religion-SA 22.12.: Lernen 4/4 Vortag\, leichte Abfrage\, früh en
  den (25 Min\; Teil des groben Lernplans)
 DTSTART;TZID="UTC+01:00":20261221T173500
 DTEND;TZID="UTC+01:00":20261221T180000
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:4127ce28-5971-8152-8f29-e16f5db9caec@notion2cal
 URL:https://app.notion.com/p/Religion-SA-22-12-Lernen-4-4-Vortag-leichte-A
  bfrage-fr-h-enden-25-Min-Teil-des-groben-Lernplan-4127ce28597181528f29e16f
@@ -278,7 +223,7 @@ SUMMARY:Deutsch-SA 12.03.: Lernen 1/4 Überblick (Podcast\, lesen\, dann A
  bfrage) (25 Min\; Teil des groben Lernplans)
 DTSTART;TZID="UTC+01:00":20270219T173500
 DTEND;TZID="UTC+01:00":20270219T180000
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:4127ce28-5971-8152-b687-f6c757669a86@notion2cal
 URL:https://app.notion.com/p/Deutsch-SA-12-03-Lernen-1-4-berblick-Podcast-
  lesen-dann-Abfrage-25-Min-Teil-des-groben-Lern-4127ce2859718152b687f6c7576
@@ -289,7 +234,7 @@ SUMMARY:Englisch-SA 09.03.: Lernen 4/4 Vortag\, leichte Abfrage\, früh en
  den (25 Min\; Teil des groben Lernplans)
 DTSTART;TZID="UTC+01:00":20270308T173500
 DTEND;TZID="UTC+01:00":20270308T180000
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:4127ce28-5971-815a-b19d-cd5c89887223@notion2cal
 URL:https://app.notion.com/p/Englisch-SA-09-03-Lernen-4-4-Vortag-leichte-A
  bfrage-fr-h-enden-25-Min-Teil-des-groben-Lernplan-4127ce285971815ab19dcd5c
@@ -300,7 +245,7 @@ SUMMARY:Geo-SA 13.01.: Lernen 2/4 Abfrage aus dem Kopf (25 Min\; Teil des
  groben Lernplans)
 DTSTART;TZID="UTC+01:00":20270102T120000
 DTEND;TZID="UTC+01:00":20270102T122500
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:4127ce28-5971-8173-aa77-fd660f664630@notion2cal
 URL:https://app.notion.com/p/Geo-SA-13-01-Lernen-2-4-Abfrage-aus-dem-Kopf-
  25-Min-Teil-des-groben-Lernplans-4127ce2859718173aa77fd660f664630
@@ -310,7 +255,7 @@ SUMMARY:Mathe-SA 04.03.: Lernen 1/4 Überblick (Podcast\, lesen\, dann Abf
  rage) (25 Min\; Teil des groben Lernplans)
 DTSTART;TZID="UTC+01:00":20270211T173500
 DTEND;TZID="UTC+01:00":20270211T180000
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:4127ce28-5971-8196-9846-ef55f56ea6ba@notion2cal
 URL:https://app.notion.com/p/Mathe-SA-04-03-Lernen-1-4-berblick-Podcast-le
  sen-dann-Abfrage-25-Min-Teil-des-groben-Lernpl-4127ce28597181969846ef55f56
@@ -321,7 +266,7 @@ SUMMARY:Deutsch-SA 12.03.: Lernen 4/4 Vortag\, leichte Abfrage\, früh end
  en (25 Min\; Teil des groben Lernplans)
 DTSTART;TZID="UTC+01:00":20270311T173500
 DTEND;TZID="UTC+01:00":20270311T180000
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:4127ce28-5971-81ae-8acf-e24957030e5f@notion2cal
 URL:https://app.notion.com/p/Deutsch-SA-12-03-Lernen-4-4-Vortag-leichte-Ab
  frage-fr-h-enden-25-Min-Teil-des-groben-Lernplans-4127ce28597181ae8acfe249
@@ -332,7 +277,7 @@ SUMMARY:Englisch-SA 09.03.: Lernen 1/4 Überblick (Podcast\, lesen\, dann
  Abfrage) (25 Min\; Teil des groben Lernplans)
 DTSTART;TZID="UTC+01:00":20270216T173500
 DTEND;TZID="UTC+01:00":20270216T180000
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:4127ce28-5971-81b1-8c15-c68bf0796fb3@notion2cal
 URL:https://app.notion.com/p/Englisch-SA-09-03-Lernen-1-4-berblick-Podcast
  -lesen-dann-Abfrage-25-Min-Teil-des-groben-Ler-4127ce28597181b18c15c68bf07
@@ -343,7 +288,7 @@ SUMMARY:Deutsch-SA 12.03.: Lernen 2/4 Abfrage aus dem Kopf (25 Min\; Teil
  des groben Lernplans)
 DTSTART;TZID="UTC+01:00":20270226T173500
 DTEND;TZID="UTC+01:00":20270226T180000
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:4127ce28-5971-81b2-ad86-c13c96db41a7@notion2cal
 URL:https://app.notion.com/p/Deutsch-SA-12-03-Lernen-2-4-Abfrage-aus-dem-K
  opf-25-Min-Teil-des-groben-Lernplans-4127ce28597181b2ad86c13c96db41a7
@@ -353,7 +298,7 @@ SUMMARY:Mathe-SA 04.03.: Lernen 2/4 Abfrage aus dem Kopf (25 Min\; Teil de
  s groben Lernplans)
 DTSTART;TZID="UTC+01:00":20270218T173500
 DTEND;TZID="UTC+01:00":20270218T180000
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:4127ce28-5971-81c7-b6dd-fb717291f6c7@notion2cal
 URL:https://app.notion.com/p/Mathe-SA-04-03-Lernen-2-4-Abfrage-aus-dem-Kop
  f-25-Min-Teil-des-groben-Lernplans-4127ce28597181c7b6ddfb717291f6c7
@@ -364,7 +309,7 @@ SUMMARY:Religion-SA 22.12.: Lernen 2/4 Abfrage aus dem Kopf (25 Min\; erst
  opplung: nach Stoff klären]
 DTSTART;TZID="UTC+01:00":20261209T173500
 DTEND;TZID="UTC+01:00":20261209T180000
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:4127ce28-5971-81c9-a5ed-e44a0602ad3b@notion2cal
 URL:https://app.notion.com/p/Religion-SA-22-12-Lernen-2-4-Abfrage-aus-dem-
  Kopf-25-Min-erst-nach-gekl-rtem-Stoff-Mo-per-Handy-4127ce28597181c9a5ede44
@@ -375,7 +320,7 @@ SUMMARY:Englisch-SA 09.03.: Lernen 3/4 Abfrage der Fehlerthemen (25 Min\;
  Teil des groben Lernplans)
 DTSTART;TZID="UTC+01:00":20270302T173500
 DTEND;TZID="UTC+01:00":20270302T180000
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:4127ce28-5971-81cb-9bef-d7b13c0455d6@notion2cal
 URL:https://app.notion.com/p/Englisch-SA-09-03-Lernen-3-4-Abfrage-der-Fehl
  erthemen-25-Min-Teil-des-groben-Lernplans-4127ce28597181cb9befd7b13c0455d6
@@ -385,7 +330,7 @@ SUMMARY:Mathe-SA 04.03.: Lernen 3/4 Abfrage der Fehlerthemen (25 Min\; Tei
  l des groben Lernplans)
 DTSTART;TZID="UTC+01:00":20270225T173500
 DTEND;TZID="UTC+01:00":20270225T180000
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:4127ce28-5971-81d9-9b00-e7a35e4bdc22@notion2cal
 URL:https://app.notion.com/p/Mathe-SA-04-03-Lernen-3-4-Abfrage-der-Fehlert
  hemen-25-Min-Teil-des-groben-Lernplans-4127ce28597181d99b00e7a35e4bdc22
@@ -395,7 +340,7 @@ SUMMARY:Geo-SA 13.01.: Lernen 4/4 Vortag\, leichte Abfrage\, früh enden (
  25 Min\; Teil des groben Lernplans)
 DTSTART;TZID="UTC+01:00":20270112T173500
 DTEND;TZID="UTC+01:00":20270112T180000
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:4127ce28-5971-81dd-9323-d24193dfa77a@notion2cal
 URL:https://app.notion.com/p/Geo-SA-13-01-Lernen-4-4-Vortag-leichte-Abfrag
  e-fr-h-enden-25-Min-Teil-des-groben-Lernplans-4127ce28597181dd9323d24193df
@@ -406,7 +351,7 @@ SUMMARY:Kunst-SA 18.12.: Lernen 3/4 Abfrage der Fehlerthemen (25 Min\; Tei
  l des groben Lernplans)
 DTSTART;TZID="UTC+01:00":20261212T123000
 DTEND;TZID="UTC+01:00":20261212T125500
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:4127ce28-5971-8116-a25b-f2a33a2f6e64@notion2cal
 URL:https://app.notion.com/p/Kunst-SA-18-12-Lernen-3-4-Abfrage-der-Fehlert
  hemen-25-Min-Teil-des-groben-Lernplans-4127ce2859718116a25bf2a33a2f6e64
@@ -416,7 +361,7 @@ SUMMARY:Kunst-SA 18.12.: Lernen 4/4 Vortag\, leichte Abfrage\, früh enden
   (25 Min\; Teil des groben Lernplans)
 DTSTART;TZID="UTC+01:00":20261217T173500
 DTEND;TZID="UTC+01:00":20261217T180000
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:4127ce28-5971-815a-8827-cb077ee05e01@notion2cal
 URL:https://app.notion.com/p/Kunst-SA-18-12-Lernen-4-4-Vortag-leichte-Abfr
  age-fr-h-enden-25-Min-Teil-des-groben-Lernplans-4127ce285971815a8827cb077e
@@ -427,7 +372,7 @@ SUMMARY:Englisch-SA 15.12.: Lernen 4/4 Vortag\, leichte Abfrage\, früh en
  den (25 Min\; Teil des groben Lernplans)
 DTSTART;TZID="UTC+01:00":20261214T173500
 DTEND;TZID="UTC+01:00":20261214T180000
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:4127ce28-5971-81bb-aead-e3307657a1ea@notion2cal
 URL:https://app.notion.com/p/Englisch-SA-15-12-Lernen-4-4-Vortag-leichte-A
  bfrage-fr-h-enden-25-Min-Teil-des-groben-Lernplan-4127ce28597181bbaeade330
@@ -440,7 +385,7 @@ SUMMARY:Franz-SA 09.12.: Lernen 4/4 Vortag\, kalt abfragen (depuis\, il y
  ng\, Frist Mi)
 DTSTART;TZID="UTC+01:00":20261208T160000
 DTEND;TZID="UTC+01:00":20261208T164000
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:4127ce28-5971-81e8-b6db-d651d1c3fef9@notion2cal
 URL:https://app.notion.com/p/Franz-SA-09-12-Lernen-4-4-Vortag-kalt-abfrage
  n-depuis-il-y-a-en-attendant-la-plupart-Partizi-4127ce28597181e8b6dbd651d1
@@ -452,7 +397,7 @@ SUMMARY:Deutsch-SA 11.12.: Lernen 4/4 Vortag\, leicht: Einleitung und Glie
  \, früh enden (25 Min)
 DTSTART;TZID="UTC+01:00":20261210T173500
 DTEND;TZID="UTC+01:00":20261210T180000
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:4127ce28-5971-81e9-8c33-ca942ee2d0e3@notion2cal
 URL:https://app.notion.com/p/Deutsch-SA-11-12-Lernen-4-4-Vortag-leicht-Ein
  leitung-und-Gliederung-aus-dem-Kopf-Checkliste-PD-4127ce28597181e98c33ca94
@@ -462,7 +407,7 @@ BEGIN:VEVENT
 SUMMARY:Französisch: Podcast-Abgabe (Leopold bestätigt 22.10.\; Aufgaben
  stellung noch erfragen)
 DTSTART;VALUE=DATE:20270111
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:4017ce28-5971-8184-918b-e3b76c6212ef@notion2cal
 URL:https://app.notion.com/p/Franz-sisch-Podcast-Abgabe-Leopold-best-tigt-
  22-10-Aufgabenstellung-noch-erfragen-4017ce2859718184918be3b76c6212ef
@@ -470,7 +415,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Geo: Schulaufgabe (2geo)
 DTSTART;VALUE=DATE:20270113
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:3f57ce28-5971-810a-b9f4-c1e039fcad41@notion2cal
 URL:https://app.notion.com/p/Geo-Schulaufgabe-2geo-3f57ce285971810ab9f4c1e
  039fcad41
@@ -478,7 +423,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Deutsch: Schulaufgabe (2D2)
 DTSTART;VALUE=DATE:20270312
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:3f57ce28-5971-814a-b7c9-f853e35f425b@notion2cal
 URL:https://app.notion.com/p/Deutsch-Schulaufgabe-2D2-3f57ce285971814ab7c9
  f853e35f425b
@@ -486,7 +431,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Religion: Schulaufgabe (2k1)
 DTSTART;VALUE=DATE:20261222
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:3f57ce28-5971-816c-a5dc-f29bbf7e56d5@notion2cal
 URL:https://app.notion.com/p/Religion-Schulaufgabe-2k1-3f57ce285971816ca5d
  cf29bbf7e56d5
@@ -494,7 +439,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Kunst: Schulaufgabe (2ku st)
 DTSTART;VALUE=DATE:20261218
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:3f57ce28-5971-818c-b39b-da9ddd8095d2@notion2cal
 URL:https://app.notion.com/p/Kunst-Schulaufgabe-2ku-st-3f57ce285971818cb39
  bda9ddd8095d2
@@ -502,7 +447,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Englisch: Schulaufgabe (2E1)
 DTSTART;VALUE=DATE:20270309
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:3f57ce28-5971-81b5-96af-c9ab76c9414e@notion2cal
 URL:https://app.notion.com/p/Englisch-Schulaufgabe-2E1-3f57ce28597181b596a
  fc9ab76c9414e
@@ -510,7 +455,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Deutsch: Schulaufgabe (2D2)
 DTSTART;VALUE=DATE:20261211
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:3f57ce28-5971-81b8-a023-cc28232022d4@notion2cal
 URL:https://app.notion.com/p/Deutsch-Schulaufgabe-2D2-3f57ce28597181b8a023
  cc28232022d4
@@ -518,7 +463,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Französisch: Schulaufgabe (2f1)
 DTSTART;VALUE=DATE:20261209
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:3f57ce28-5971-81c3-bc3a-e85dfad9693e@notion2cal
 URL:https://app.notion.com/p/Franz-sisch-Schulaufgabe-2f1-3f57ce28597181c3
  bc3ae85dfad9693e
@@ -526,7 +471,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Mathe: Schulaufgabe (2M2)
 DTSTART;VALUE=DATE:20270304
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:3f57ce28-5971-81f7-ac56-d2df7551a1d9@notion2cal
 URL:https://app.notion.com/p/Mathe-Schulaufgabe-2M2-3f57ce28597181f7ac56d2
  df7551a1d9
@@ -534,7 +479,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Englisch: Schulaufgabe (2E1)
 DTSTART;VALUE=DATE:20261215
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:3f57ce28-5971-81f9-ab60-fae5821c741e@notion2cal
 URL:https://app.notion.com/p/Englisch-Schulaufgabe-2E1-3f57ce28597181f9ab6
  0fae5821c741e
@@ -543,7 +488,7 @@ BEGIN:VEVENT
 SUMMARY:Sommerferien Bayern
 DTSTART;VALUE=DATE:20270802
 DTEND;VALUE=DATE:20270913
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:3e67ce28-5971-810b-9517-d59ebee7759b@notion2cal
 URL:https://app.notion.com/p/Sommerferien-Bayern-3e67ce285971810b9517d59eb
  ee7759b
@@ -552,7 +497,7 @@ BEGIN:VEVENT
 SUMMARY:Pfingstferien Bayern
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270528
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:3e67ce28-5971-811d-b66a-c1c8ae6f9a19@notion2cal
 URL:https://app.notion.com/p/Pfingstferien-Bayern-3e67ce285971811db66ac1c8
  ae6f9a19
@@ -561,7 +506,7 @@ BEGIN:VEVENT
 SUMMARY:Frühjahrsferien Bayern
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270212
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:3e67ce28-5971-8145-a93e-ca0cf3209f67@notion2cal
 URL:https://app.notion.com/p/Fr-hjahrsferien-Bayern-3e67ce2859718145a93eca
  0cf3209f67
@@ -570,7 +515,7 @@ BEGIN:VEVENT
 SUMMARY:Weihnachtsferien Bayern
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20270108
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:3e67ce28-5971-8163-91dc-e92dab068ac0@notion2cal
 URL:https://app.notion.com/p/Weihnachtsferien-Bayern-3e67ce285971816391dce
  92dab068ac0
@@ -579,7 +524,7 @@ BEGIN:VEVENT
 SUMMARY:Osterferien Bayern
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270402
-DTSTAMP:20261208T004001Z
+DTSTAMP:20261208T111635Z
 UID:3e67ce28-5971-816c-ab65-ef27fd74f8be@notion2cal
 URL:https://app.notion.com/p/Osterferien-Bayern-3e67ce285971816cab65ef27fd
  74f8be
