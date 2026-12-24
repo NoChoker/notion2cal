@@ -7,7 +7,7 @@ BEGIN:VEVENT
 SUMMARY:Heiligabend mit der Familie (Open End)
 DTSTART;TZID="UTC+01:00":20261224T160000
 DTEND;TZID="UTC+01:00":20261224T230000
-DTSTAMP:20261224T075206Z
+DTSTAMP:20261224T151555Z
 UID:4407ce28-5971-810f-9a0e-d73fcb4bbc06@notion2cal
 URL:https://app.notion.com/p/Heiligabend-mit-der-Familie-Open-End-4407ce28
  5971810f9a0ed73fcb4bbc06
@@ -23,106 +23,37 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:EW Nachtserie bewerten\, Teil 1 (rund 8 von 19 Trades)
-DTSTART;TZID="UTC+01:00":20261224T121500
-DTEND;TZID="UTC+01:00":20261224T124500
-DTSTAMP:20261224T075206Z
-UID:4407ce28-5971-81fb-a557-f76cec69dbc4@notion2cal
-URL:https://app.notion.com/p/EW-Nachtserie-bewerten-Teil-1-rund-8-von-19-T
- rades-4407ce28597181fba557f76cec69dbc4
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Abendformular ausfüllen
 DTSTART;TZID="UTC+01:00":20261224T210500
 DTEND;TZID="UTC+01:00":20261224T212000
-DTSTAMP:20261224T075206Z
+DTSTAMP:20261224T151555Z
 UID:43f7ce28-5971-8129-980f-fdd4a95e5d27@notion2cal
 URL:https://app.notion.com/p/Abendformular-ausf-llen-43f7ce2859718129980ff
  dd4a95e5d27
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Trades journalen (ANT + Tesla ins Stock Journal\, Bitcoin\, Silber
- \, Gold) + Tagesjournal
-DTSTART;TZID="UTC+01:00":20261224T145000
-DTEND;TZID="UTC+01:00":20261224T155000
-DTSTAMP:20261224T075206Z
-UID:43f7ce28-5971-817a-bfc5-cda86464c541@notion2cal
-URL:https://app.notion.com/p/Trades-journalen-ANT-Tesla-ins-Stock-Journal-
- Bitcoin-Silber-Gold-Tagesjournal-43f7ce285971817abfc5cda86464c541
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Folero-Videos ansehen und abnehmen (Schnüre\, Weg zur Schule\, Wu
- rflinie)
-DTSTART;TZID="UTC+01:00":20261224T142000
-DTEND;TZID="UTC+01:00":20261224T145000
-DTSTAMP:20261224T075206Z
-UID:43f7ce28-5971-8137-96b3-f31ca1ad05fd@notion2cal
-URL:https://app.notion.com/p/Folero-Videos-ansehen-und-abnehmen-Schn-re-We
- g-zur-Schule-Wurflinie-43f7ce285971813796b3f31ca1ad05fd
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Mech Echtgeld: IBKR-Futures frei? Kapital doppelt nutzbar? (Fixblo
- ck\, Engpass\, Laptop)
-DTSTART;TZID="UTC+01:00":20261224T112000
-DTEND;TZID="UTC+01:00":20261224T115000
-DTSTAMP:20261224T075206Z
-UID:43f7ce28-5971-816f-9852-e7deceda2939@notion2cal
-URL:https://app.notion.com/p/Mech-Echtgeld-IBKR-Futures-frei-Kapital-doppe
- lt-nutzbar-Fixblock-Engpass-Laptop-43f7ce285971816f9852e7deceda2939
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Mech Echtgeld: IBKR-Futures frei? Kapital doppelt nutzbar? (Fi
- xblock\, Engpass\, Laptop)
-TRIGGER:-PT1H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Mech Echtgeld: IBKR-Futures frei? Kapital doppelt nutzbar? (Fi
- xblock\, Engpass\, Laptop)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Entscheidungen Sammelseite (zuerst Prompt-Karten\, Frist abgelaufe
- n)
-DTSTART;TZID="UTC+01:00":20261224T115500
-DTEND;TZID="UTC+01:00":20261224T121500
-DTSTAMP:20261224T075206Z
-UID:43f7ce28-5971-81b8-b87e-e98d35c3133e@notion2cal
-URL:https://app.notion.com/p/Entscheidungen-Sammelseite-zuerst-Prompt-Kart
- en-Frist-abgelaufen-43f7ce28597181b8b87ee98d35c3133e
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Koenz-Kommentare Rest
 DTSTART;TZID="UTC+01:00":20270105T150000
 DTEND;TZID="UTC+01:00":20270105T153000
-DTSTAMP:20261224T075206Z
+DTSTAMP:20261224T151555Z
 UID:43f7ce28-5971-8100-ac8b-ed27ac7a3d02@notion2cal
 URL:https://app.notion.com/p/Koenz-Kommentare-Rest-43f7ce2859718100ac8bed2
  7ac7a3d02
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Mittagessen
-DTSTART;TZID="UTC+01:00":20261224T124500
-DTEND;TZID="UTC+01:00":20261224T132500
-DTSTAMP:20261224T075206Z
-UID:43f7ce28-5971-8194-9fe6-f113711ec208@notion2cal
-URL:https://app.notion.com/p/Mittagessen-43f7ce28597181949fe6f113711ec208
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Englisch-Referat: Quellen prüfen (Tech Giants in Ireland)
-DTSTART;TZID="UTC+01:00":20261224T094000
-DTEND;TZID="UTC+01:00":20261224T101000
-DTSTAMP:20261224T075206Z
+DTSTART:20261225T063000Z
+DTEND:20261225T070000Z
+DTSTAMP:20261224T151555Z
 UID:43f7ce28-5971-816d-bf9e-f250d615d6b0@notion2cal
 URL:https://app.notion.com/p/Englisch-Referat-Quellen-pr-fen-Tech-Giants-i
  n-Ireland-43f7ce285971816dbf9ef250d615d6b0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Französisch: Quellen des Blatts prüfen
-DTSTART;TZID="UTC+01:00":20261224T090000
-DTEND;TZID="UTC+01:00":20261224T093500
-DTSTAMP:20261224T075206Z
+DTSTART:20261225T081500Z
+DTEND:20261225T085000Z
+DTSTAMP:20261224T151555Z
 UID:43f7ce28-5971-813c-a850-df6e25fbb0ad@notion2cal
 URL:https://app.notion.com/p/Franz-sisch-Quellen-des-Blatts-pr-fen-43f7ce2
  85971813ca850df6e25fbb0ad
@@ -131,7 +62,7 @@ BEGIN:VEVENT
 SUMMARY:Englisch-Präsentation Tech Giants: Generalprobe
 DTSTART;TZID="UTC+01:00":20270110T100000
 DTEND;TZID="UTC+01:00":20270110T103000
-DTSTAMP:20261224T075206Z
+DTSTAMP:20261224T151555Z
 UID:43e7ce28-5971-81dd-85d9-e918b333d4ef@notion2cal
 URL:https://app.notion.com/p/Englisch-Pr-sentation-Tech-Giants-Generalprob
  e-43e7ce28597181dd85d9e918b333d4ef
@@ -140,25 +71,16 @@ BEGIN:VEVENT
 SUMMARY:Englisch-Präsentation Tech Giants: einmal mit Stoppuhr sprechen
 DTSTART;TZID="UTC+01:00":20270106T100000
 DTEND;TZID="UTC+01:00":20270106T103000
-DTSTAMP:20261224T075206Z
+DTSTAMP:20261224T151555Z
 UID:43e7ce28-5971-817b-9889-eeab961356be@notion2cal
 URL:https://app.notion.com/p/Englisch-Pr-sentation-Tech-Giants-einmal-mit-
  Stoppuhr-sprechen-43e7ce285971817b9889eeab961356be
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Lesen 20 Min (Fixblock\, nach den schulischen Sachen)
-DTSTART;TZID="UTC+01:00":20261224T105500
-DTEND;TZID="UTC+01:00":20261224T111500
-DTSTAMP:20261224T075206Z
-UID:43e7ce28-5971-8146-9193-c499b4b33454@notion2cal
-URL:https://app.notion.com/p/Lesen-20-Min-Fixblock-nach-den-schulischen-Sa
- chen-43e7ce28597181469193c499b4b33454
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Mathe wiederholen 3 (Fehlerthemen)
 DTSTART;TZID="UTC+01:00":20270107T100000
 DTEND;TZID="UTC+01:00":20270107T104500
-DTSTAMP:20261224T075206Z
+DTSTAMP:20261224T151555Z
 UID:43e7ce28-5971-81a1-ac9b-fec6cc2db291@notion2cal
 URL:https://app.notion.com/p/Mathe-wiederholen-3-Fehlerthemen-43e7ce285971
  81a1ac9bfec6cc2db291
@@ -167,7 +89,7 @@ BEGIN:VEVENT
 SUMMARY:Mathe wiederholen 2 (Geraden/Ebenen\, Abfrage)
 DTSTART;TZID="UTC+01:00":20270105T100000
 DTEND;TZID="UTC+01:00":20270105T104500
-DTSTAMP:20261224T075206Z
+DTSTAMP:20261224T151555Z
 UID:43e7ce28-5971-81dc-b081-ca934e4e2df1@notion2cal
 URL:https://app.notion.com/p/Mathe-wiederholen-2-Geraden-Ebenen-Abfrage-43
  e7ce28597181dcb081ca934e4e2df1
@@ -176,7 +98,7 @@ BEGIN:VEVENT
 SUMMARY:Urlaub
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20270104
-DTSTAMP:20261224T075206Z
+DTSTAMP:20261224T151555Z
 UID:43e7ce28-5971-819f-b1b9-c8e4a3fa27d1@notion2cal
 URL:https://app.notion.com/p/Urlaub-43e7ce285971819fb1b9c8e4a3fa27d1
 END:VEVENT
@@ -185,38 +107,17 @@ SUMMARY:Mathe wiederholen: aktuellen Stoff (Geraden/Ebenen) mit Claude erk
  lären lassen
 DTSTART;TZID="UTC+01:00":20270105T100000
 DTEND;TZID="UTC+01:00":20270105T104500
-DTSTAMP:20261224T075206Z
+DTSTAMP:20261224T151555Z
 UID:43e7ce28-5971-81c9-9849-e34e5c9976fc@notion2cal
 URL:https://app.notion.com/p/Mathe-wiederholen-aktuellen-Stoff-Geraden-Ebe
  nen-mit-Claude-erkl-ren-lassen-43e7ce28597181c99849e34e5c9976fc
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Erinnerung: mit Celina noch etwas ausmachen (Französisch-Podcast)
-DTSTART;TZID="UTC+01:00":20261224T104500
-DTEND;TZID="UTC+01:00":20261224T105500
-DTSTAMP:20261224T075206Z
-UID:43e7ce28-5971-81cf-90fc-c018c514f76c@notion2cal
-URL:https://app.notion.com/p/Erinnerung-mit-Celina-noch-etwas-ausmachen-Fr
- anz-sisch-Podcast-43e7ce28597181cf90fcc018c514f76c
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Erinnerung: mit Celina noch etwas ausmachen (Französisch-Podc
- ast)
-TRIGGER:-PT1H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Erinnerung: mit Celina noch etwas ausmachen (Französisch-Podc
- ast)
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Optionen-Leitfaden „How to Trade Options“ (Unusual Whales) les
  en (Annahme Sa statt Heiligabend)
 DTSTART;TZID="UTC+01:00":20270105T170000
 DTEND;TZID="UTC+01:00":20270105T180000
-DTSTAMP:20261224T075206Z
+DTSTAMP:20261224T151555Z
 UID:43d7ce28-5971-8102-b8c8-f3b512f25829@notion2cal
 URL:https://app.notion.com/p/Optionen-Leitfaden-How-to-Trade-Options-Unusu
  al-Whales-lesen-Annahme-Sa-statt-Heiligabend-43d7ce2859718102b8c8f3b512f25
@@ -224,45 +125,25 @@ URL:https://app.notion.com/p/Optionen-Leitfaden-How-to-Trade-Options-Unusu
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:EW Bias-Probe sichten (20 Routinen) + 8 Regelfragen (P1\, Handy)
-DTSTART;TZID="UTC+01:00":20261225T093000
-DTEND;TZID="UTC+01:00":20261225T100000
-DTSTAMP:20261224T075206Z
+DTSTART;VALUE=DATE:20261225
+DTSTAMP:20261224T151555Z
 UID:43d7ce28-5971-81ce-97fc-cd41c8fff153@notion2cal
 URL:https://app.notion.com/p/EW-Bias-Probe-sichten-20-Routinen-8-Regelfrag
  en-P1-Handy-43d7ce28597181ce97fccd41c8fff153
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Folero: Astra-Session\, „Die Pumpe“ und V-015–017 beurteilen
-DTSTART;TZID="UTC+01:00":20261225T110500
-DTEND;TZID="UTC+01:00":20261225T115000
-DTSTAMP:20261224T075206Z
+DTSTART;VALUE=DATE:20261225
+DTSTAMP:20261224T151555Z
 UID:43d7ce28-5971-8164-bd20-f2edeb2d24a2@notion2cal
 URL:https://app.notion.com/p/Folero-Astra-Session-Die-Pumpe-und-V-015-017-
  beurteilen-43d7ce2859718164bd20f2edeb2d24a2
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Krafttraining Beine oder Bauch (Beine nur\, wenn der Hals gut ist)
-DTSTART;TZID="UTC+01:00":20261224T133000
-DTEND;TZID="UTC+01:00":20261224T141500
-DTSTAMP:20261224T075206Z
-UID:43d7ce28-5971-81ab-827c-ec11a5a28b5b@notion2cal
-URL:https://app.notion.com/p/Krafttraining-Beine-oder-Bauch-Beine-nur-wenn
- -der-Hals-gut-ist-43d7ce28597181ab827cec11a5a28b5b
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Geo-SA 13.01.: Lernen 1/4 Überblick (25 Min)
-DTSTART;TZID="UTC+01:00":20261224T101500
-DTEND;TZID="UTC+01:00":20261224T104000
-DTSTAMP:20261224T075206Z
-UID:43d7ce28-5971-814d-9741-d8bf03be955a@notion2cal
-URL:https://app.notion.com/p/Geo-SA-13-01-Lernen-1-4-berblick-25-Min-43d7c
- e285971814d9741d8bf03be955a
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Volumenprofile (Trading\, Laptop)
 DTSTART;TZID="UTC+01:00":20270105T110000
 DTEND;TZID="UTC+01:00":20270105T113000
-DTSTAMP:20261224T075206Z
+DTSTAMP:20261224T151555Z
 UID:43d7ce28-5971-81af-97b4-c48df4da5383@notion2cal
 URL:https://app.notion.com/p/Volumenprofile-Trading-Laptop-43d7ce28597181a
  f97b4c48df4da5383
@@ -271,9 +152,8 @@ BEGIN:VEVENT
 SUMMARY:Laptop-Rest: Terra-Referenzbilder (Stilvorbilder Simplicissimus\, 
  Fern\, Vox)\, Soundza-Anmeldung\, Pilot-Routine deaktivieren (vom Sa versc
  hoben\; Annahme)
-DTSTART;TZID="UTC+01:00":20261225T115500
-DTEND;TZID="UTC+01:00":20261225T124000
-DTSTAMP:20261224T075206Z
+DTSTART;VALUE=DATE:20261225
+DTSTAMP:20261224T151555Z
 UID:43a7ce28-5971-81cb-b8d0-f71e22270985@notion2cal
 URL:https://app.notion.com/p/Laptop-Rest-Terra-Referenzbilder-Stilvorbilde
  r-Simplicissimus-Fern-Vox-Soundza-Anmeldung-Pilo-43a7ce28597181cbb8d0f71e2
@@ -284,7 +164,7 @@ SUMMARY:EW: blinden Belege-Test (Karte 21 + 24) + Astra-Blindzählungen du
  rchschauen
 DTSTART;TZID="UTC+01:00":20270105T140000
 DTEND;TZID="UTC+01:00":20270105T143000
-DTSTAMP:20261224T075206Z
+DTSTAMP:20261224T151555Z
 UID:43a7ce28-5971-8138-9a2f-dec11ac6483c@notion2cal
 URL:https://app.notion.com/p/EW-blinden-Belege-Test-Karte-21-24-Astra-Blin
  dz-hlungen-durchschauen-43a7ce28597181389a2fdec11ac6483c
@@ -292,7 +172,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Mathematik: Kurzarbeit
 DTSTART;VALUE=DATE:20270121
-DTSTAMP:20261224T075206Z
+DTSTAMP:20261224T151555Z
 UID:4387ce28-5971-8168-a3c0-c70484883f8f@notion2cal
 URL:https://app.notion.com/p/Mathematik-Kurzarbeit-4387ce2859718168a3c0c70
  484883f8f
@@ -300,7 +180,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Mathematik: Klausur
 DTSTART;VALUE=DATE:20270304
-DTSTAMP:20261224T075206Z
+DTSTAMP:20261224T151555Z
 UID:4387ce28-5971-8188-9b24-fc193f72b9f6@notion2cal
 URL:https://app.notion.com/p/Mathematik-Klausur-4387ce28597181889b24fc193f
  72b9f6
@@ -310,7 +190,7 @@ SUMMARY:Abitur: Zeitraum Kolloquien\, Woche 1 – persönlicher Termin off
  en
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270604
-DTSTAMP:20261224T075206Z
+DTSTAMP:20261224T151555Z
 UID:4387ce28-5971-8122-aad2-e5412e4abec4@notion2cal
 URL:https://app.notion.com/p/Abitur-Zeitraum-Kolloquien-Woche-1-pers-nlich
  er-Termin-offen-4387ce2859718122aad2e5412e4abec4
@@ -319,7 +199,7 @@ BEGIN:VEVENT
 SUMMARY:Abitur: Frist für mündliche Zusatzprüfungen (falls erforderlich
  )
 DTSTART;VALUE=DATE:20270618
-DTSTAMP:20261224T075206Z
+DTSTAMP:20261224T151555Z
 UID:4387ce28-5971-818c-a618-e6d91de6a32d@notion2cal
 URL:https://app.notion.com/p/Abitur-Frist-f-r-m-ndliche-Zusatzpr-fungen-fa
  lls-erforderlich-4387ce285971818ca618e6d91de6a32d
@@ -329,7 +209,7 @@ SUMMARY:Abitur: Zeitraum Kolloquien\, Woche 2 – persönlicher Termin off
  en
 DTSTART;VALUE=DATE:20270607
 DTEND;VALUE=DATE:20270611
-DTSTAMP:20261224T075206Z
+DTSTAMP:20261224T151555Z
 UID:4387ce28-5971-81a5-bf84-d171da7130a2@notion2cal
 URL:https://app.notion.com/p/Abitur-Zeitraum-Kolloquien-Woche-2-pers-nlich
  er-Termin-offen-4387ce28597181a5bf84d171da7130a2
@@ -337,7 +217,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ausgabe der Abiturzeugnisse
 DTSTART;VALUE=DATE:20270625
-DTSTAMP:20261224T075206Z
+DTSTAMP:20261224T151555Z
 UID:4387ce28-5971-81bf-b55e-ec20a4c38c23@notion2cal
 URL:https://app.notion.com/p/Ausgabe-der-Abiturzeugnisse-4387ce28597181bfb
  55eec20a4c38c23
@@ -345,7 +225,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Abitur-Prüfungstermin Deutsch (schriftlich)
 DTSTART;VALUE=DATE:20270427
-DTSTAMP:20261224T075206Z
+DTSTAMP:20261224T151555Z
 UID:4387ce28-5971-8101-94b4-dbfea7fd68e7@notion2cal
 URL:https://app.notion.com/p/Abitur-Pr-fungstermin-Deutsch-schriftlich-438
  7ce285971810194b4dbfea7fd68e7
@@ -353,7 +233,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Abitur-Prüfungstermin Englisch (schriftlich)
 DTSTART;VALUE=DATE:20270430
-DTSTAMP:20261224T075206Z
+DTSTAMP:20261224T151555Z
 UID:4387ce28-5971-8193-aa94-de9e1f6f3cb0@notion2cal
 URL:https://app.notion.com/p/Abitur-Pr-fungstermin-Englisch-schriftlich-43
  87ce2859718193aa94de9e1f6f3cb0
@@ -361,7 +241,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Abitur-Prüfungstermin Mathematik (schriftlich)
 DTSTART;VALUE=DATE:20270505
-DTSTAMP:20261224T075206Z
+DTSTAMP:20261224T151555Z
 UID:4387ce28-5971-81a7-ad88-d1609bcce2f0@notion2cal
 URL:https://app.notion.com/p/Abitur-Pr-fungstermin-Mathematik-schriftlich-
  4387ce28597181a7ad88d1609bcce2f0
@@ -370,9 +250,8 @@ BEGIN:VEVENT
 SUMMARY:Claude + Leopold (Sonnet-Session): POI-Folgetest „Break Vorwoche
  nhoch/-tief\, 4-h-Ausstieg“\, 13 EW-Fragen\, EW-Regel Multi-1-2 / Welle 
  3 bestätigen
-DTSTART;TZID="UTC+01:00":20261225T100000
-DTEND;TZID="UTC+01:00":20261225T110000
-DTSTAMP:20261224T075206Z
+DTSTART;VALUE=DATE:20261225
+DTSTAMP:20261224T151555Z
 UID:4377ce28-5971-8116-94d0-fc67edbc9556@notion2cal
 URL:https://app.notion.com/p/Claude-Leopold-Sonnet-Session-POI-Folgetest-B
  reak-Vorwochenhoch-tief-4-h-Ausstieg-13-EW-Fr-4377ce285971811694d0fc67edbc
@@ -382,7 +261,7 @@ BEGIN:VEVENT
 SUMMARY:ElevenLabs-Abo KÜNDIGEN (Frist heute\, unbedingt)
 DTSTART;TZID="UTC+01:00":20270113T090000
 DTEND;TZID="UTC+01:00":20270113T090000
-DTSTAMP:20261224T075206Z
+DTSTAMP:20261224T151555Z
 UID:4367ce28-5971-8108-a49a-f38b873440ad@notion2cal
 URL:https://app.notion.com/p/ElevenLabs-Abo-K-NDIGEN-Frist-heute-unbedingt
  -4367ce2859718108a49af38b873440ad
@@ -401,7 +280,7 @@ BEGIN:VEVENT
 SUMMARY:Erinnerung: ElevenLabs-Abo KÜNDIGEN am 13.01. (in 1 Tag)
 DTSTART;TZID="UTC+01:00":20270112T090000
 DTEND;TZID="UTC+01:00":20270112T090000
-DTSTAMP:20261224T075206Z
+DTSTAMP:20261224T151555Z
 UID:4367ce28-5971-815e-a51a-df4c82a345a9@notion2cal
 URL:https://app.notion.com/p/Erinnerung-ElevenLabs-Abo-K-NDIGEN-am-13-01-i
  n-1-Tag-4367ce285971815ea51adf4c82a345a9
@@ -421,7 +300,7 @@ SUMMARY:Erinnerung: ElevenLabs-Abo muss am 13.01. gekündigt werden (in 4
  Tagen)
 DTSTART;TZID="UTC+01:00":20270109T090000
 DTEND;TZID="UTC+01:00":20270109T090000
-DTSTAMP:20261224T075206Z
+DTSTAMP:20261224T151555Z
 UID:4367ce28-5971-81a0-adc7-e078987bd42d@notion2cal
 URL:https://app.notion.com/p/Erinnerung-ElevenLabs-Abo-muss-am-13-01-gek-n
  digt-werden-in-4-Tagen-4367ce28597181a0adc7e078987bd42d
@@ -442,7 +321,7 @@ BEGIN:VEVENT
 SUMMARY:Tanzschule (Abfahrt 16:50\, Heimkehr ca. 19:00\, kein Bus)
 DTSTART;TZID="UTC+01:00":20270121T173000
 DTEND;TZID="UTC+01:00":20270121T183000
-DTSTAMP:20261224T075206Z
+DTSTAMP:20261224T151555Z
 UID:4347ce28-5971-8123-a8fd-f4a97f0392ee@notion2cal
 URL:https://app.notion.com/p/Tanzschule-Abfahrt-16-50-Heimkehr-ca-19-00-ke
  in-Bus-4347ce2859718123a8fdf4a97f0392ee
@@ -461,7 +340,7 @@ BEGIN:VEVENT
 SUMMARY:Tanzschule (Abfahrt 16:50\, Heimkehr ca. 19:00\, kein Bus)
 DTSTART;TZID="UTC+01:00":20270114T173000
 DTEND;TZID="UTC+01:00":20270114T183000
-DTSTAMP:20261224T075206Z
+DTSTAMP:20261224T151555Z
 UID:4347ce28-5971-814a-a62e-f91985ae5349@notion2cal
 URL:https://app.notion.com/p/Tanzschule-Abfahrt-16-50-Heimkehr-ca-19-00-ke
  in-Bus-4347ce285971814aa62ef91985ae5349
@@ -481,7 +360,7 @@ SUMMARY:Geschichte: kleine schriftliche Leistungserhebung (Stoff vom Vorta
  g)
 DTSTART;TZID="UTC+01:00":20270112T080000
 DTEND;TZID="UTC+01:00":20270112T084500
-DTSTAMP:20261224T075206Z
+DTSTAMP:20261224T151555Z
 UID:4297ce28-5971-810a-b036-ff1032fb7439@notion2cal
 URL:https://app.notion.com/p/Geschichte-kleine-schriftliche-Leistungserheb
  ung-Stoff-vom-Vortag-4297ce285971810ab036ff1032fb7439
@@ -503,7 +382,7 @@ SUMMARY:Geo-SA 13.01.: Lernen 3/4 Abfrage der Fehlerthemen (45 Min\; Teil
  des groben Lernplans)
 DTSTART;TZID="UTC+01:00":20270109T120000
 DTEND;TZID="UTC+01:00":20270109T124500
-DTSTAMP:20261224T075206Z
+DTSTAMP:20261224T151555Z
 UID:4127ce28-5971-811c-9f0d-db78b9ab71dd@notion2cal
 URL:https://app.notion.com/p/Geo-SA-13-01-Lernen-3-4-Abfrage-der-Fehlerthe
  men-45-Min-Teil-des-groben-Lernplans-4127ce285971811c9f0ddb78b9ab71dd
@@ -513,7 +392,7 @@ SUMMARY:Deutsch-SA 12.03.: Lernen 3/4 Abfrage der Fehlerthemen (25 Min\; T
  eil des groben Lernplans)
 DTSTART;TZID="UTC+01:00":20270305T173500
 DTEND;TZID="UTC+01:00":20270305T180000
-DTSTAMP:20261224T075206Z
+DTSTAMP:20261224T151555Z
 UID:4127ce28-5971-8129-a492-e904894b0ac0@notion2cal
 URL:https://app.notion.com/p/Deutsch-SA-12-03-Lernen-3-4-Abfrage-der-Fehle
  rthemen-25-Min-Teil-des-groben-Lernplans-4127ce2859718129a492e904894b0ac0
@@ -523,7 +402,7 @@ SUMMARY:Mathe-SA 04.03.: Lernen 4/4 Vortag\, leichte Abfrage\, früh enden
   (25 Min\; Teil des groben Lernplans)
 DTSTART;TZID="UTC+01:00":20270303T173500
 DTEND;TZID="UTC+01:00":20270303T180000
-DTSTAMP:20261224T075206Z
+DTSTAMP:20261224T151555Z
 UID:4127ce28-5971-8144-a3da-c6bf619aaa7c@notion2cal
 URL:https://app.notion.com/p/Mathe-SA-04-03-Lernen-4-4-Vortag-leichte-Abfr
  age-fr-h-enden-25-Min-Teil-des-groben-Lernplans-4127ce2859718144a3dac6bf61
@@ -534,7 +413,7 @@ SUMMARY:Englisch-SA 09.03.: Lernen 2/4 Abfrage aus dem Kopf (25 Min\; Teil
   des groben Lernplans)
 DTSTART;TZID="UTC+01:00":20270223T173500
 DTEND;TZID="UTC+01:00":20270223T180000
-DTSTAMP:20261224T075206Z
+DTSTAMP:20261224T151555Z
 UID:4127ce28-5971-814e-9089-e6801a17b36e@notion2cal
 URL:https://app.notion.com/p/Englisch-SA-09-03-Lernen-2-4-Abfrage-aus-dem-
  Kopf-25-Min-Teil-des-groben-Lernplans-4127ce285971814e9089e6801a17b36e
@@ -544,7 +423,7 @@ SUMMARY:Deutsch-SA 12.03.: Lernen 1/4 Überblick (Podcast\, lesen\, dann A
  bfrage) (25 Min\; Teil des groben Lernplans)
 DTSTART;TZID="UTC+01:00":20270219T173500
 DTEND;TZID="UTC+01:00":20270219T180000
-DTSTAMP:20261224T075206Z
+DTSTAMP:20261224T151555Z
 UID:4127ce28-5971-8152-b687-f6c757669a86@notion2cal
 URL:https://app.notion.com/p/Deutsch-SA-12-03-Lernen-1-4-berblick-Podcast-
  lesen-dann-Abfrage-25-Min-Teil-des-groben-Lern-4127ce2859718152b687f6c7576
@@ -555,7 +434,7 @@ SUMMARY:Englisch-SA 09.03.: Lernen 4/4 Vortag\, leichte Abfrage\, früh en
  den (25 Min\; Teil des groben Lernplans)
 DTSTART;TZID="UTC+01:00":20270308T173500
 DTEND;TZID="UTC+01:00":20270308T180000
-DTSTAMP:20261224T075206Z
+DTSTAMP:20261224T151555Z
 UID:4127ce28-5971-815a-b19d-cd5c89887223@notion2cal
 URL:https://app.notion.com/p/Englisch-SA-09-03-Lernen-4-4-Vortag-leichte-A
  bfrage-fr-h-enden-25-Min-Teil-des-groben-Lernplan-4127ce285971815ab19dcd5c
@@ -566,7 +445,7 @@ SUMMARY:Geo-SA 13.01.: Lernen 2/4 Abfrage aus dem Kopf (25 Min\; Teil des
  groben Lernplans)
 DTSTART;TZID="UTC+01:00":20270102T120000
 DTEND;TZID="UTC+01:00":20270102T122500
-DTSTAMP:20261224T075206Z
+DTSTAMP:20261224T151555Z
 UID:4127ce28-5971-8173-aa77-fd660f664630@notion2cal
 URL:https://app.notion.com/p/Geo-SA-13-01-Lernen-2-4-Abfrage-aus-dem-Kopf-
  25-Min-Teil-des-groben-Lernplans-4127ce2859718173aa77fd660f664630
@@ -576,7 +455,7 @@ SUMMARY:Mathe-SA 04.03.: Lernen 1/4 Überblick (Podcast\, lesen\, dann Abf
  rage) (25 Min\; Teil des groben Lernplans)
 DTSTART;TZID="UTC+01:00":20270211T173500
 DTEND;TZID="UTC+01:00":20270211T180000
-DTSTAMP:20261224T075206Z
+DTSTAMP:20261224T151555Z
 UID:4127ce28-5971-8196-9846-ef55f56ea6ba@notion2cal
 URL:https://app.notion.com/p/Mathe-SA-04-03-Lernen-1-4-berblick-Podcast-le
  sen-dann-Abfrage-25-Min-Teil-des-groben-Lernpl-4127ce28597181969846ef55f56
@@ -587,7 +466,7 @@ SUMMARY:Deutsch-SA 12.03.: Lernen 4/4 Vortag\, leichte Abfrage\, früh end
  en (25 Min\; Teil des groben Lernplans)
 DTSTART;TZID="UTC+01:00":20270311T173500
 DTEND;TZID="UTC+01:00":20270311T180000
-DTSTAMP:20261224T075206Z
+DTSTAMP:20261224T151555Z
 UID:4127ce28-5971-81ae-8acf-e24957030e5f@notion2cal
 URL:https://app.notion.com/p/Deutsch-SA-12-03-Lernen-4-4-Vortag-leichte-Ab
  frage-fr-h-enden-25-Min-Teil-des-groben-Lernplans-4127ce28597181ae8acfe249
@@ -598,7 +477,7 @@ SUMMARY:Englisch-SA 09.03.: Lernen 1/4 Überblick (Podcast\, lesen\, dann
  Abfrage) (25 Min\; Teil des groben Lernplans)
 DTSTART;TZID="UTC+01:00":20270216T173500
 DTEND;TZID="UTC+01:00":20270216T180000
-DTSTAMP:20261224T075206Z
+DTSTAMP:20261224T151555Z
 UID:4127ce28-5971-81b1-8c15-c68bf0796fb3@notion2cal
 URL:https://app.notion.com/p/Englisch-SA-09-03-Lernen-1-4-berblick-Podcast
  -lesen-dann-Abfrage-25-Min-Teil-des-groben-Ler-4127ce28597181b18c15c68bf07
@@ -609,7 +488,7 @@ SUMMARY:Deutsch-SA 12.03.: Lernen 2/4 Abfrage aus dem Kopf (25 Min\; Teil
  des groben Lernplans)
 DTSTART;TZID="UTC+01:00":20270226T173500
 DTEND;TZID="UTC+01:00":20270226T180000
-DTSTAMP:20261224T075206Z
+DTSTAMP:20261224T151555Z
 UID:4127ce28-5971-81b2-ad86-c13c96db41a7@notion2cal
 URL:https://app.notion.com/p/Deutsch-SA-12-03-Lernen-2-4-Abfrage-aus-dem-K
  opf-25-Min-Teil-des-groben-Lernplans-4127ce28597181b2ad86c13c96db41a7
@@ -619,7 +498,7 @@ SUMMARY:Mathe-SA 04.03.: Lernen 2/4 Abfrage aus dem Kopf (25 Min\; Teil de
  s groben Lernplans)
 DTSTART;TZID="UTC+01:00":20270218T173500
 DTEND;TZID="UTC+01:00":20270218T180000
-DTSTAMP:20261224T075206Z
+DTSTAMP:20261224T151555Z
 UID:4127ce28-5971-81c7-b6dd-fb717291f6c7@notion2cal
 URL:https://app.notion.com/p/Mathe-SA-04-03-Lernen-2-4-Abfrage-aus-dem-Kop
  f-25-Min-Teil-des-groben-Lernplans-4127ce28597181c7b6ddfb717291f6c7
@@ -629,7 +508,7 @@ SUMMARY:Englisch-SA 09.03.: Lernen 3/4 Abfrage der Fehlerthemen (25 Min\;
  Teil des groben Lernplans)
 DTSTART;TZID="UTC+01:00":20270302T173500
 DTEND;TZID="UTC+01:00":20270302T180000
-DTSTAMP:20261224T075206Z
+DTSTAMP:20261224T151555Z
 UID:4127ce28-5971-81cb-9bef-d7b13c0455d6@notion2cal
 URL:https://app.notion.com/p/Englisch-SA-09-03-Lernen-3-4-Abfrage-der-Fehl
  erthemen-25-Min-Teil-des-groben-Lernplans-4127ce28597181cb9befd7b13c0455d6
@@ -639,7 +518,7 @@ SUMMARY:Mathe-SA 04.03.: Lernen 3/4 Abfrage der Fehlerthemen (25 Min\; Tei
  l des groben Lernplans)
 DTSTART;TZID="UTC+01:00":20270225T173500
 DTEND;TZID="UTC+01:00":20270225T180000
-DTSTAMP:20261224T075206Z
+DTSTAMP:20261224T151555Z
 UID:4127ce28-5971-81d9-9b00-e7a35e4bdc22@notion2cal
 URL:https://app.notion.com/p/Mathe-SA-04-03-Lernen-3-4-Abfrage-der-Fehlert
  hemen-25-Min-Teil-des-groben-Lernplans-4127ce28597181d99b00e7a35e4bdc22
@@ -649,7 +528,7 @@ SUMMARY:Geo-SA 13.01.: Lernen 4/4 Vortag\, leichte Abfrage\, früh enden (
  25 Min\; Teil des groben Lernplans)
 DTSTART;TZID="UTC+01:00":20270112T173500
 DTEND;TZID="UTC+01:00":20270112T180000
-DTSTAMP:20261224T075206Z
+DTSTAMP:20261224T151555Z
 UID:4127ce28-5971-81dd-9323-d24193dfa77a@notion2cal
 URL:https://app.notion.com/p/Geo-SA-13-01-Lernen-4-4-Vortag-leichte-Abfrag
  e-fr-h-enden-25-Min-Teil-des-groben-Lernplans-4127ce28597181dd9323d24193df
@@ -659,7 +538,7 @@ BEGIN:VEVENT
 SUMMARY:Französisch: Podcast-Abgabe bis 23:59 auf ByCS (laut Aufgabenblat
  t)
 DTSTART;VALUE=DATE:20270113
-DTSTAMP:20261224T075206Z
+DTSTAMP:20261224T151555Z
 UID:4017ce28-5971-8184-918b-e3b76c6212ef@notion2cal
 URL:https://app.notion.com/p/Franz-sisch-Podcast-Abgabe-bis-23-59-auf-ByCS
  -laut-Aufgabenblatt-4017ce2859718184918be3b76c6212ef
@@ -667,7 +546,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Geo: Schulaufgabe (2geo)
 DTSTART;VALUE=DATE:20270113
-DTSTAMP:20261224T075207Z
+DTSTAMP:20261224T151555Z
 UID:3f57ce28-5971-810a-b9f4-c1e039fcad41@notion2cal
 URL:https://app.notion.com/p/Geo-Schulaufgabe-2geo-3f57ce285971810ab9f4c1e
  039fcad41
@@ -675,7 +554,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Deutsch: Schulaufgabe (2D2)
 DTSTART;VALUE=DATE:20270312
-DTSTAMP:20261224T075207Z
+DTSTAMP:20261224T151555Z
 UID:3f57ce28-5971-814a-b7c9-f853e35f425b@notion2cal
 URL:https://app.notion.com/p/Deutsch-Schulaufgabe-2D2-3f57ce285971814ab7c9
  f853e35f425b
@@ -683,7 +562,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Englisch: Schulaufgabe (2E1)
 DTSTART;VALUE=DATE:20270309
-DTSTAMP:20261224T075207Z
+DTSTAMP:20261224T151555Z
 UID:3f57ce28-5971-81b5-96af-c9ab76c9414e@notion2cal
 URL:https://app.notion.com/p/Englisch-Schulaufgabe-2E1-3f57ce28597181b596a
  fc9ab76c9414e
@@ -691,7 +570,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Mathe: Schulaufgabe (2M2)
 DTSTART;VALUE=DATE:20270304
-DTSTAMP:20261224T075207Z
+DTSTAMP:20261224T151555Z
 UID:3f57ce28-5971-81f7-ac56-d2df7551a1d9@notion2cal
 URL:https://app.notion.com/p/Mathe-Schulaufgabe-2M2-3f57ce28597181f7ac56d2
  df7551a1d9
@@ -700,7 +579,7 @@ BEGIN:VEVENT
 SUMMARY:Sommerferien Bayern
 DTSTART;VALUE=DATE:20270802
 DTEND;VALUE=DATE:20270913
-DTSTAMP:20261224T075207Z
+DTSTAMP:20261224T151555Z
 UID:3e67ce28-5971-810b-9517-d59ebee7759b@notion2cal
 URL:https://app.notion.com/p/Sommerferien-Bayern-3e67ce285971810b9517d59eb
  ee7759b
@@ -709,7 +588,7 @@ BEGIN:VEVENT
 SUMMARY:Pfingstferien Bayern
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270528
-DTSTAMP:20261224T075207Z
+DTSTAMP:20261224T151555Z
 UID:3e67ce28-5971-811d-b66a-c1c8ae6f9a19@notion2cal
 URL:https://app.notion.com/p/Pfingstferien-Bayern-3e67ce285971811db66ac1c8
  ae6f9a19
@@ -718,7 +597,7 @@ BEGIN:VEVENT
 SUMMARY:Frühjahrsferien Bayern
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270212
-DTSTAMP:20261224T075207Z
+DTSTAMP:20261224T151555Z
 UID:3e67ce28-5971-8145-a93e-ca0cf3209f67@notion2cal
 URL:https://app.notion.com/p/Fr-hjahrsferien-Bayern-3e67ce2859718145a93eca
  0cf3209f67
@@ -727,7 +606,7 @@ BEGIN:VEVENT
 SUMMARY:Weihnachtsferien Bayern
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20270108
-DTSTAMP:20261224T075207Z
+DTSTAMP:20261224T151555Z
 UID:3e67ce28-5971-8163-91dc-e92dab068ac0@notion2cal
 URL:https://app.notion.com/p/Weihnachtsferien-Bayern-3e67ce285971816391dce
  92dab068ac0
@@ -736,7 +615,7 @@ BEGIN:VEVENT
 SUMMARY:Osterferien Bayern
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270402
-DTSTAMP:20261224T075207Z
+DTSTAMP:20261224T151555Z
 UID:3e67ce28-5971-816c-ab65-ef27fd74f8be@notion2cal
 URL:https://app.notion.com/p/Osterferien-Bayern-3e67ce285971816cab65ef27fd
  74f8be
